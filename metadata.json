@@ -1,0 +1,9 @@
+{
+  "name": "Aliados del Sabor",
+  "description": "Plataforma de consultoría y certificación de cultura de servicio para el sector gastronómico.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
